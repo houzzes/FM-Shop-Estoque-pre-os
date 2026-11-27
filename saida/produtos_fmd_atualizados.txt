@@ -1,7 +1,7 @@
 PRODUTOS DO E-COMMERCE FM DO BRASIL - PREÇOS ATUALIZADOS
 ==========================================================
 Site: https://loja.fmdobrasil.com.br/
-Data de atualização: 21/10/2026
+Data de atualização: 27/11/2026
 
 ⚠️ IMPORTANTE: Esta listagem contém os PREÇOS ATUALIZADOS coletados diretamente do site.
 Gerada automaticamente pelo monitor de preços da Houzzes.
@@ -269,32 +269,40 @@ CATEGORIA: FORNOS
    CÓDIGO: WITT_8065003
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/ug6kxn687-forno-para-pizza-witt-etna-fermo
-   PREÇO ATUAL: R$ 6.399,00 (ou R$ 6.079,05 via Pix)
-   PARCELAMENTO: até 12x de R$ 554,27
+   PREÇO ATUAL: R$ 5.760,00 (ou R$ 5.472,00 via Pix)
+   PREÇO ANTERIOR: R$ 6.399,00 (ou R$ 6.079,05 via Pix)
+   VARIAÇÃO: -639,00 (-10.0%) ⬇️
+   PARCELAMENTO: até 12x de R$ 498,92
    ESTOQUE: Disponível
 
 33. PRODUTO: Forno para pizza Witt Etna Rotante
    CÓDIGO: WITT_8065001
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/forno-para-pizza-witt-etna-rotante
-   PREÇO ATUAL: R$ 8.212,00 (ou R$ 7.801,40 via Pix)
-   PARCELAMENTO: até 12x de R$ 711,31
+   PREÇO ATUAL: A partir de R$ 7.390,80 (ou a partir de R$ 7.021,26 via Pix)
+   PREÇO ANTERIOR: R$ 8.212,00 (ou R$ 7.801,40 via Pix)
+   VARIAÇÃO: -821,20 (-10.0%) ⬇️
+   PARCELAMENTO: até 12x de R$ 640,18
    ESTOQUE: Disponível
 
 34. PRODUTO: Forno para pizza Witt Etna Rotante Control 16&quot;
    CÓDIGO: WITT_1000003
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/yhu3bozqw-forno-para-pizza-witt-etna-rotante-control
-   PREÇO ATUAL: R$ 10.999,00 (ou R$ 10.449,05 via Pix)
-   PARCELAMENTO: até 12x de R$ 952,72
+   PREÇO ATUAL: R$ 9.899,00 (ou R$ 9.404,05 via Pix)
+   PREÇO ANTERIOR: R$ 10.999,00 (ou R$ 10.449,05 via Pix)
+   VARIAÇÃO: -1.100,00 (-10.0%) ⬇️
+   PARCELAMENTO: até 12x de R$ 857,44
    ESTOQUE: Disponível
 
 35. PRODUTO: Forno para pizza Witt Piccolo Rotante
    CÓDIGO: WITT_8065018
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/forno-para-pizza-witt-piccolo-rotante
-   PREÇO ATUAL: R$ 5.858,00 (ou R$ 5.565,10 via Pix)
-   PARCELAMENTO: até 12x de R$ 507,41
+   PREÇO ATUAL: R$ 5.270,00 (ou R$ 5.006,50 via Pix)
+   PREÇO ANTERIOR: R$ 5.858,00 (ou R$ 5.565,10 via Pix)
+   VARIAÇÃO: -588,00 (-10.0%) ⬇️
+   PARCELAMENTO: até 12x de R$ 456,48
    ESTOQUE: Disponível
 
 CATEGORIA: PÁS DE PIZZA

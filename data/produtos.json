@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-10-21T15:26:52.322Z",
+  "coletadoEm": "2026-11-27T19:33:30.734Z",
   "total": 46,
   "produtos": [
     {
@@ -413,9 +413,9 @@
       "categoria": "FORNOS",
       "sobConsulta": false,
       "aPartirDe": false,
-      "precoCartao": 6399,
-      "precoPix": 6079.05,
-      "parcelamento": "até 12x de R$ 554,27",
+      "precoCartao": 5760,
+      "precoPix": 5472,
+      "parcelamento": "até 12x de R$ 498,92",
       "estoque": "Disponível"
     },
     {
@@ -425,10 +425,10 @@
       "link": "https://loja.fmdobrasil.com.br/forno-para-pizza-witt-etna-rotante",
       "categoria": "FORNOS",
       "sobConsulta": false,
-      "aPartirDe": false,
-      "precoCartao": 8212,
-      "precoPix": 7801.4,
-      "parcelamento": "até 12x de R$ 711,31",
+      "aPartirDe": true,
+      "precoCartao": 7390.8,
+      "precoPix": 7021.26,
+      "parcelamento": "até 12x de R$ 640,18",
       "estoque": "Disponível"
     },
     {
@@ -439,9 +439,9 @@
       "categoria": "FORNOS",
       "sobConsulta": false,
       "aPartirDe": false,
-      "precoCartao": 10999,
-      "precoPix": 10449.05,
-      "parcelamento": "até 12x de R$ 952,72",
+      "precoCartao": 9899,
+      "precoPix": 9404.05,
+      "parcelamento": "até 12x de R$ 857,44",
       "estoque": "Disponível"
     },
     {
@@ -452,9 +452,9 @@
       "categoria": "FORNOS",
       "sobConsulta": false,
       "aPartirDe": false,
-      "precoCartao": 5858,
-      "precoPix": 5565.1,
-      "parcelamento": "até 12x de R$ 507,41",
+      "precoCartao": 5270,
+      "precoPix": 5006.5,
+      "parcelamento": "até 12x de R$ 456,48",
       "estoque": "Disponível"
     },
     {
