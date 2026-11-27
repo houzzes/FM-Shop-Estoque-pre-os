@@ -299,3 +299,21 @@
 - Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
 - Estado final OK: 46 treinamento(s) gerenciado(s).
 
+## 27/11/2026, 16:33:39 — MODE=full — SUCESSO
+
+- Agente 3E22C85CD272807E9D886A87BAFD9D52: name="Julia"
+- Coleta: 46 produtos.
+- Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
+- Treinamentos de texto na Julia: 82 (gerenciados: 46, intocáveis: 36).
+- Plano: criar 0, atualizar 4, excluir 0, sem mudança 42, duplicados a limpar 0.
+-   ~ ATUALIZAR WITT_8065003 — Forno para pizza Witt Etna Fermo
+-   ~ ATUALIZAR WITT_8065001 — Forno para pizza Witt Etna Rotante
+-   ~ ATUALIZAR WITT_1000003 — Forno para pizza Witt Etna Rotante Control 16&quot;
+-   ~ ATUALIZAR WITT_8065018 — Forno para pizza Witt Piccolo Rotante
+- ATUALIZADO WITT_8065003 (3F6CC919526D7043275F626007930DB9)
+- ATUALIZADO WITT_8065001 (3F6CC91A11028072BF569607577B7903)
+- ATUALIZADO WITT_1000003 (3F6CC91AD5D920C273E8DAE3A0090D82)
+- ATUALIZADO WITT_8065018 (3F6CC91BCC9530B5A5C3D614F373F6EB)
+- Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
+- Estado final OK: 46 treinamento(s) gerenciado(s).
+
