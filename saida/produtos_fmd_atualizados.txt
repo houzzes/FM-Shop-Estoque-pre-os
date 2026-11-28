@@ -1,7 +1,7 @@
 PRODUTOS DO E-COMMERCE FM DO BRASIL - PREÇOS ATUALIZADOS
 ==========================================================
 Site: https://loja.fmdobrasil.com.br/
-Data de atualização: 27/11/2026
+Data de atualização: 28/11/2026
 
 ⚠️ IMPORTANTE: Esta listagem contém os PREÇOS ATUALIZADOS coletados diretamente do site.
 Gerada automaticamente pelo monitor de preços da Houzzes.
@@ -31,8 +31,10 @@ CATEGORIA: ACESSÓRIOS
    CÓDIGO: WITT_48651052
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/f5nb8bp0w-capa-de-protecao-para-forno-de-pizza-witt-etna-rotante-novo-modelo
-   PREÇO ATUAL: R$ 495,00 (ou R$ 470,25 via Pix)
-   PARCELAMENTO: até 12x de R$ 42,87
+   PREÇO ATUAL: R$ 420,00 (ou R$ 399,00 via Pix)
+   PREÇO ANTERIOR: R$ 495,00 (ou R$ 470,25 via Pix)
+   VARIAÇÃO: -75,00 (-15.2%) ⬇️
+   PARCELAMENTO: até 12x de R$ 36,37
    ESTOQUE: Disponível
 
 4. PRODUTO: Colher de pizzaiolo Cerutti Inox
@@ -234,16 +236,20 @@ CATEGORIA: CHURRASQUEIRAS
    CÓDIGO: NQ_EBBQZEM01
    MARCA: NomadiQ
    LINK: https://loja.fmdobrasil.com.br/nomadiq-churrasqueira-eletrica-portatil-zement-220v
-   PREÇO ATUAL: R$ 2.249,00 (ou R$ 2.136,55 via Pix)
-   PARCELAMENTO: até 12x de R$ 194,80
+   PREÇO ATUAL: R$ 2.000,00 (ou R$ 1.900,00 via Pix)
+   PREÇO ANTERIOR: R$ 2.249,00 (ou R$ 2.136,55 via Pix)
+   VARIAÇÃO: -249,00 (-11.1%) ⬇️
+   PARCELAMENTO: até 12x de R$ 173,23
    ESTOQUE: Disponível
 
 29. PRODUTO: NomadiQ Churrasqueira Portátil a Gás - Preto - Conexão de válvula Lindal EN417
    CÓDIGO: NQ_GBBQBLK01
    MARCA: NomadiQ
    LINK: https://loja.fmdobrasil.com.br/nomadiq-churrasqueira-portatil-a-gas-preto-conexao-de-valvula-lindal-en417
-   PREÇO ATUAL: R$ 2.249,00 (ou R$ 2.136,55 via Pix)
-   PARCELAMENTO: até 12x de R$ 194,80
+   PREÇO ATUAL: R$ 2.000,00 (ou R$ 1.900,00 via Pix)
+   PREÇO ANTERIOR: R$ 2.249,00 (ou R$ 2.136,55 via Pix)
+   VARIAÇÃO: -249,00 (-11.1%) ⬇️
+   PARCELAMENTO: até 12x de R$ 173,23
    ESTOQUE: Disponível
 
 30. PRODUTO: NomadiQ Fogão Portátil - Preto - Conexão válvula Lindal EN417
@@ -265,50 +271,58 @@ CATEGORIA: FORNOS
    PARCELAMENTO: até 12x de R$ 43,22
    ESTOQUE: Disponível
 
-32. PRODUTO: Forno para pizza Witt Etna Fermo
+32. PRODUTO: Forno para pizza Witt eGNITE Control 13 - 220V
+   CÓDIGO: WITT_10000251x
+   MARCA: WITT
+   LINK: https://loja.fmdobrasil.com.br/zs9hywgy0-forno-para-pizza-witt-etna-control-13-rotante
+   PREÇO ATUAL: R$ 6.390,00 (ou R$ 6.070,50 via Pix)
+   PARCELAMENTO: até 12x de R$ 553,49
+   ESTOQUE: Disponível
+
+33. PRODUTO: Forno para pizza Witt Etna Control 13&quot; Rotante
+   CÓDIGO: WITT_10000242x
+   MARCA: WITT
+   LINK: https://loja.fmdobrasil.com.br/jce8o6k6h-forno-para-pizza-witt-piccolo-rotante
+   PREÇO ATUAL: R$ 5.850,00 (ou R$ 5.557,50 via Pix)
+   PARCELAMENTO: até 12x de R$ 506,72
+   ESTOQUE: Disponível
+
+34. PRODUTO: Forno para pizza Witt Etna Fermo
    CÓDIGO: WITT_8065003
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/ug6kxn687-forno-para-pizza-witt-etna-fermo
    PREÇO ATUAL: R$ 5.760,00 (ou R$ 5.472,00 via Pix)
-   PREÇO ANTERIOR: R$ 6.399,00 (ou R$ 6.079,05 via Pix)
-   VARIAÇÃO: -639,00 (-10.0%) ⬇️
    PARCELAMENTO: até 12x de R$ 498,92
    ESTOQUE: Disponível
 
-33. PRODUTO: Forno para pizza Witt Etna Rotante
+35. PRODUTO: Forno para pizza Witt Etna Rotante
    CÓDIGO: WITT_8065001
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/forno-para-pizza-witt-etna-rotante
    PREÇO ATUAL: A partir de R$ 7.390,80 (ou a partir de R$ 7.021,26 via Pix)
-   PREÇO ANTERIOR: R$ 8.212,00 (ou R$ 7.801,40 via Pix)
-   VARIAÇÃO: -821,20 (-10.0%) ⬇️
    PARCELAMENTO: até 12x de R$ 640,18
    ESTOQUE: Disponível
 
-34. PRODUTO: Forno para pizza Witt Etna Rotante Control 16&quot;
+36. PRODUTO: Forno para pizza Witt Etna Rotante Control 16&quot;
    CÓDIGO: WITT_1000003
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/yhu3bozqw-forno-para-pizza-witt-etna-rotante-control
    PREÇO ATUAL: R$ 9.899,00 (ou R$ 9.404,05 via Pix)
-   PREÇO ANTERIOR: R$ 10.999,00 (ou R$ 10.449,05 via Pix)
-   VARIAÇÃO: -1.100,00 (-10.0%) ⬇️
    PARCELAMENTO: até 12x de R$ 857,44
    ESTOQUE: Disponível
 
-35. PRODUTO: Forno para pizza Witt Piccolo Rotante
+37. PRODUTO: Forno para pizza Witt Piccolo Rotante
    CÓDIGO: WITT_8065018
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/forno-para-pizza-witt-piccolo-rotante
    PREÇO ATUAL: R$ 5.270,00 (ou R$ 5.006,50 via Pix)
-   PREÇO ANTERIOR: R$ 5.858,00 (ou R$ 5.565,10 via Pix)
-   VARIAÇÃO: -588,00 (-10.0%) ⬇️
    PARCELAMENTO: até 12x de R$ 456,48
    ESTOQUE: Disponível
 
 CATEGORIA: PÁS DE PIZZA
 =======================
 
-36. PRODUTO: Pá Cerutti Inox (10) em alumínio anodizado quadrado perfurado dourado cabo marrom
+38. PRODUTO: Pá Cerutti Inox (10) em alumínio anodizado quadrado perfurado dourado cabo marrom
    CÓDIGO: CI_DM792F
    MARCA: Cerutti Inox
    LINK: https://loja.fmdobrasil.com.br/pa-cerutti-inox-10-em-aluminio-anodizado-quadrado-perfurado-dourado-cabo-marrom
@@ -316,7 +330,7 @@ CATEGORIA: PÁS DE PIZZA
    PARCELAMENTO: até 12x de R$ 93,20
    ESTOQUE: Disponível
 
-37. PRODUTO: Pá Cerutti Inox (10) em alumínio anodizado redonda perfurada dourada Ø 36 cm cabo marrom 120 cm
+39. PRODUTO: Pá Cerutti Inox (10) em alumínio anodizado redonda perfurada dourada Ø 36 cm cabo marrom 120 cm
    CÓDIGO: CI_DM790FR
    MARCA: Cerutti Inox
    LINK: https://loja.fmdobrasil.com.br/pa-cerutti-inox-10-em-aluminio-anodizado-redonda-perfurada-dourada-36-cm-cabo-marrom-120-cm
@@ -324,7 +338,7 @@ CATEGORIA: PÁS DE PIZZA
    PARCELAMENTO: até 12x de R$ 86,61
    ESTOQUE: Disponível
 
-38. PRODUTO: Pá Cerutti Inox de girar pizza 730 perfurada cabo deslizante vermelho
+40. PRODUTO: Pá Cerutti Inox de girar pizza 730 perfurada cabo deslizante vermelho
    CÓDIGO: CI_730
    MARCA: Cerutti Inox
    LINK: https://loja.fmdobrasil.com.br/pa-cerutti-inox-de-girar-pizza-730-perfurada-cabo-deslizante-vermelho
@@ -332,14 +346,14 @@ CATEGORIA: PÁS DE PIZZA
    PARCELAMENTO: até 12x de R$ 29,79
    ESTOQUE: Disponível
 
-39. PRODUTO: Pá Cerutti Inox de girar pizza 742 perfurada reforçada cabo deslizante cinza
+41. PRODUTO: Pá Cerutti Inox de girar pizza 742 perfurada reforçada cabo deslizante cinza
    CÓDIGO: CI_742FG
    MARCA: Cerutti Inox
    LINK: https://loja.fmdobrasil.com.br/pa-cerutti-inox-de-girar-pizza-742-perfurada-reforcada-cabo-deslizante-cinza
    PREÇO: SOB CONSULTA (falar com o comercial)
    ESTOQUE: Indisponível
 
-40. PRODUTO: Pá Cerutti Inox perfurada SMART quadrada
+42. PRODUTO: Pá Cerutti Inox perfurada SMART quadrada
    CÓDIGO: CI_796
    MARCA: Cerutti Inox
    LINK: https://loja.fmdobrasil.com.br/pa-cerutti-inox-perfurada-smart-quadrada
@@ -347,7 +361,7 @@ CATEGORIA: PÁS DE PIZZA
    PARCELAMENTO: até 12x de R$ 25,63
    ESTOQUE: Disponível
 
-41. PRODUTO: Pá Cerutti Inox TULIP quadrada perfurada cabo vermelho
+43. PRODUTO: Pá Cerutti Inox TULIP quadrada perfurada cabo vermelho
    CÓDIGO: CI_752F
    MARCA: Cerutti Inox
    LINK: https://loja.fmdobrasil.com.br/pa-cerutti-inox-tulip-quadrada-perfurada-cabo-vermelho
@@ -355,7 +369,7 @@ CATEGORIA: PÁS DE PIZZA
    PARCELAMENTO: até 12x de R$ 66,61
    ESTOQUE: Disponível
 
-42. PRODUTO: Pá Cerutti Inox TULIP retangular perfurada cabo vermelho
+44. PRODUTO: Pá Cerutti Inox TULIP retangular perfurada cabo vermelho
    CÓDIGO: CI_754F
    MARCA: Cerutti Inox
    LINK: https://loja.fmdobrasil.com.br/pa-cerutti-inox-tulip-retangular-perfurada-cabo-vermelho
@@ -363,7 +377,7 @@ CATEGORIA: PÁS DE PIZZA
    PARCELAMENTO: até 12x de R$ 133,13
    ESTOQUE: Disponível
 
-43. PRODUTO: Pá Perfurada de Giro Witt em Aluminio para Pizza
+45. PRODUTO: Pá Perfurada de Giro Witt em Aluminio para Pizza
    CÓDIGO: WITT_4865x
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/pa-perfurada-de-giro-witt-em-aluminio-para-pizza-2025-07-22-17-40-08
@@ -371,7 +385,7 @@ CATEGORIA: PÁS DE PIZZA
    PARCELAMENTO: até 12x de R$ 33,19
    ESTOQUE: Disponível
 
-44. PRODUTO: Telha retangular azul com laterais alargadas. 40x30x3 cm
+46. PRODUTO: Telha retangular azul com laterais alargadas. 40x30x3 cm
    CÓDIGO: CI_760403003
    MARCA: Cerutti Inox
    LINK: https://loja.fmdobrasil.com.br/telha-retangular-azul-com-laterais-alargadas-40x30x3-cm
@@ -379,7 +393,7 @@ CATEGORIA: PÁS DE PIZZA
    PARCELAMENTO: até 12x de R$ 15,59
    ESTOQUE: Disponível
 
-45. PRODUTO: Telha retangular de chapa metálica azul 40X30X3cm
+47. PRODUTO: Telha retangular de chapa metálica azul 40X30X3cm
    CÓDIGO: CI_76060xxxxx-B5T7K6UX4
    MARCA: Cerutti Inox
    LINK: https://loja.fmdobrasil.com.br/b5t7k6ux4-telha-retangular-de-chapa-metalica-azul-com-paredes-retas-30x40x3-cm
@@ -387,7 +401,7 @@ CATEGORIA: PÁS DE PIZZA
    PARCELAMENTO: até 12x de R$ 19,05
    ESTOQUE: Disponível
 
-46. PRODUTO: Telha retangular de chapa metálica azul com paredes retas 60x20/40x2 cm
+48. PRODUTO: Telha retangular de chapa metálica azul com paredes retas 60x20/40x2 cm
    CÓDIGO: CI_76060xxxxx
    MARCA: Cerutti Inox
    LINK: https://loja.fmdobrasil.com.br/telha-retangular-de-chapa-metalica-azul-com-paredes-retas-60x2040x2-cm

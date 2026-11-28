@@ -1,7 +1,8 @@
-# Mudanças detectadas — 27/11/2026, 16:33:30
+# Mudanças detectadas — 28/11/2026, 15:19:25
 
-- ⬇️ Forno para pizza Witt Etna Fermo: R$ 6.399,00 → R$ 5.760,00 (-10.0%)
-- ⬇️ Forno para pizza Witt Etna Rotante: R$ 8.212,00 → R$ 7.390,80 (-10.0%)
-- ⬇️ Forno para pizza Witt Etna Rotante Control 16&quot;: R$ 10.999,00 → R$ 9.899,00 (-10.0%)
-- ⬇️ Forno para pizza Witt Piccolo Rotante: R$ 5.858,00 → R$ 5.270,00 (-10.0%)
+- ⬇️ Capa de proteção para forno de pizza Witt Piccolo Rotante: R$ 495,00 → R$ 420,00 (-15.2%)
+- ⬇️ NomadiQ Churrasqueira Elétrica Portátil - Zement - 220V: R$ 2.249,00 → R$ 2.000,00 (-11.1%)
+- ⬇️ NomadiQ Churrasqueira Portátil a Gás - Preto - Conexão de válvula Lindal EN417: R$ 2.249,00 → R$ 2.000,00 (-11.1%)
+- 🆕 Produto NOVO: Forno para pizza Witt eGNITE Control 13 - 220V — R$ 6.390,00
+- 🆕 Produto NOVO: Forno para pizza Witt Etna Control 13&quot; Rotante — R$ 5.850,00
 

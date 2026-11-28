@@ -1,6 +1,6 @@
 {
-  "coletadoEm": "2026-11-27T19:33:30.734Z",
-  "total": 46,
+  "coletadoEm": "2026-11-28T18:19:24.961Z",
+  "total": 48,
   "produtos": [
     {
       "nome": "Azeiteiro chef Cerutti Inox, aço inoxidável 18/10",
@@ -36,9 +36,9 @@
       "categoria": "ACESSÓRIOS",
       "sobConsulta": false,
       "aPartirDe": false,
-      "precoCartao": 495,
-      "precoPix": 470.25,
-      "parcelamento": "até 12x de R$ 42,87",
+      "precoCartao": 420,
+      "precoPix": 399,
+      "parcelamento": "até 12x de R$ 36,37",
       "estoque": "Disponível"
     },
     {
@@ -361,9 +361,9 @@
       "categoria": "CHURRASQUEIRAS",
       "sobConsulta": false,
       "aPartirDe": false,
-      "precoCartao": 2249,
-      "precoPix": 2136.55,
-      "parcelamento": "até 12x de R$ 194,80",
+      "precoCartao": 2000,
+      "precoPix": 1900,
+      "parcelamento": "até 12x de R$ 173,23",
       "estoque": "Disponível"
     },
     {
@@ -374,9 +374,9 @@
       "categoria": "CHURRASQUEIRAS",
       "sobConsulta": false,
       "aPartirDe": false,
-      "precoCartao": 2249,
-      "precoPix": 2136.55,
-      "parcelamento": "até 12x de R$ 194,80",
+      "precoCartao": 2000,
+      "precoPix": 1900,
+      "parcelamento": "até 12x de R$ 173,23",
       "estoque": "Disponível"
     },
     {
@@ -403,6 +403,32 @@
       "precoCartao": 499,
       "precoPix": 474.05,
       "parcelamento": "até 12x de R$ 43,22",
+      "estoque": "Disponível"
+    },
+    {
+      "nome": "Forno para pizza Witt eGNITE Control 13 - 220V",
+      "codigo": "WITT_10000251x",
+      "marca": "WITT",
+      "link": "https://loja.fmdobrasil.com.br/zs9hywgy0-forno-para-pizza-witt-etna-control-13-rotante",
+      "categoria": "FORNOS",
+      "sobConsulta": false,
+      "aPartirDe": false,
+      "precoCartao": 6390,
+      "precoPix": 6070.5,
+      "parcelamento": "até 12x de R$ 553,49",
+      "estoque": "Disponível"
+    },
+    {
+      "nome": "Forno para pizza Witt Etna Control 13&quot; Rotante",
+      "codigo": "WITT_10000242x",
+      "marca": "WITT",
+      "link": "https://loja.fmdobrasil.com.br/jce8o6k6h-forno-para-pizza-witt-piccolo-rotante",
+      "categoria": "FORNOS",
+      "sobConsulta": false,
+      "aPartirDe": false,
+      "precoCartao": 5850,
+      "precoPix": 5557.5,
+      "parcelamento": "até 12x de R$ 506,72",
       "estoque": "Disponível"
     },
     {
