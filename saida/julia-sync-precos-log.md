@@ -317,3 +317,23 @@
 - Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
 - Estado final OK: 46 treinamento(s) gerenciado(s).
 
+## 28/11/2026, 15:19:34 — MODE=full — SUCESSO
+
+- Agente 3E22C85CD272807E9D886A87BAFD9D52: name="Julia"
+- Coleta: 48 produtos.
+- Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
+- Treinamentos de texto na Julia: 82 (gerenciados: 46, intocáveis: 36).
+- Plano: criar 2, atualizar 3, excluir 0, sem mudança 43, duplicados a limpar 0.
+-   + CRIAR  WITT_10000251x — Forno para pizza Witt eGNITE Control 13 - 220V
+-   + CRIAR  WITT_10000242x — Forno para pizza Witt Etna Control 13&quot; Rotante
+-   ~ ATUALIZAR WITT_48651052 — Capa de proteção para forno de pizza Witt Piccolo Rotante
+-   ~ ATUALIZAR NQ_EBBQZEM01 — NomadiQ Churrasqueira Elétrica Portátil - Zement - 220V
+-   ~ ATUALIZAR NQ_GBBQBLK01 — NomadiQ Churrasqueira Portátil a Gás - Preto - Conexão de válvula Lindal EN417
+- CRIADO WITT_10000251x
+- CRIADO WITT_10000242x
+- ATUALIZADO WITT_48651052 (3F6CCA2F5D04305F1A5D9607577B7903)
+- ATUALIZADO NQ_EBBQZEM01 (3F6CCA4EC9E8609C1F10626007930DB9)
+- ATUALIZADO NQ_GBBQBLK01 (3F6CCA505DF5E054FC85626007930DB9)
+- Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
+- Estado final OK: 48 treinamento(s) gerenciado(s).
+
