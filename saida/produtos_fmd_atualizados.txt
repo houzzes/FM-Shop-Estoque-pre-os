@@ -1,7 +1,7 @@
 PRODUTOS DO E-COMMERCE FM DO BRASIL - PREÇOS ATUALIZADOS
 ==========================================================
 Site: https://loja.fmdobrasil.com.br/
-Data de atualização: 28/11/2026
+Data de atualização: 30/11/2026
 
 ⚠️ IMPORTANTE: Esta listagem contém os PREÇOS ATUALIZADOS coletados diretamente do site.
 Gerada automaticamente pelo monitor de preços da Houzzes.
@@ -32,8 +32,6 @@ CATEGORIA: ACESSÓRIOS
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/f5nb8bp0w-capa-de-protecao-para-forno-de-pizza-witt-etna-rotante-novo-modelo
    PREÇO ATUAL: R$ 420,00 (ou R$ 399,00 via Pix)
-   PREÇO ANTERIOR: R$ 495,00 (ou R$ 470,25 via Pix)
-   VARIAÇÃO: -75,00 (-15.2%) ⬇️
    PARCELAMENTO: até 12x de R$ 36,37
    ESTOQUE: Disponível
 
@@ -237,8 +235,6 @@ CATEGORIA: CHURRASQUEIRAS
    MARCA: NomadiQ
    LINK: https://loja.fmdobrasil.com.br/nomadiq-churrasqueira-eletrica-portatil-zement-220v
    PREÇO ATUAL: R$ 2.000,00 (ou R$ 1.900,00 via Pix)
-   PREÇO ANTERIOR: R$ 2.249,00 (ou R$ 2.136,55 via Pix)
-   VARIAÇÃO: -249,00 (-11.1%) ⬇️
    PARCELAMENTO: até 12x de R$ 173,23
    ESTOQUE: Disponível
 
@@ -247,8 +243,6 @@ CATEGORIA: CHURRASQUEIRAS
    MARCA: NomadiQ
    LINK: https://loja.fmdobrasil.com.br/nomadiq-churrasqueira-portatil-a-gas-preto-conexao-de-valvula-lindal-en417
    PREÇO ATUAL: R$ 2.000,00 (ou R$ 1.900,00 via Pix)
-   PREÇO ANTERIOR: R$ 2.249,00 (ou R$ 2.136,55 via Pix)
-   VARIAÇÃO: -249,00 (-11.1%) ⬇️
    PARCELAMENTO: até 12x de R$ 173,23
    ESTOQUE: Disponível
 
@@ -283,32 +277,40 @@ CATEGORIA: FORNOS
    CÓDIGO: WITT_10000242x
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/jce8o6k6h-forno-para-pizza-witt-piccolo-rotante
-   PREÇO ATUAL: R$ 5.850,00 (ou R$ 5.557,50 via Pix)
-   PARCELAMENTO: até 12x de R$ 506,72
+   PREÇO ATUAL: R$ 6.450,00 (ou R$ 6.127,50 via Pix)
+   PREÇO ANTERIOR: R$ 5.850,00 (ou R$ 5.557,50 via Pix)
+   VARIAÇÃO: +600,00 (+10.3%) ⬆️
+   PARCELAMENTO: até 12x de R$ 558,69
    ESTOQUE: Disponível
 
 34. PRODUTO: Forno para pizza Witt Etna Fermo
    CÓDIGO: WITT_8065003
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/ug6kxn687-forno-para-pizza-witt-etna-fermo
-   PREÇO ATUAL: R$ 5.760,00 (ou R$ 5.472,00 via Pix)
-   PARCELAMENTO: até 12x de R$ 498,92
+   PREÇO ATUAL: R$ 6.399,00 (ou R$ 6.079,05 via Pix)
+   PREÇO ANTERIOR: R$ 5.760,00 (ou R$ 5.472,00 via Pix)
+   VARIAÇÃO: +639,00 (+11.1%) ⬆️
+   PARCELAMENTO: até 12x de R$ 554,27
    ESTOQUE: Disponível
 
 35. PRODUTO: Forno para pizza Witt Etna Rotante
    CÓDIGO: WITT_8065001
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/forno-para-pizza-witt-etna-rotante
-   PREÇO ATUAL: A partir de R$ 7.390,80 (ou a partir de R$ 7.021,26 via Pix)
-   PARCELAMENTO: até 12x de R$ 640,18
+   PREÇO ATUAL: R$ 8.212,00 (ou R$ 7.801,40 via Pix)
+   PREÇO ANTERIOR: R$ 7.390,80 (ou R$ 7.021,26 via Pix)
+   VARIAÇÃO: +821,20 (+11.1%) ⬆️
+   PARCELAMENTO: até 12x de R$ 711,31
    ESTOQUE: Disponível
 
 36. PRODUTO: Forno para pizza Witt Etna Rotante Control 16&quot;
    CÓDIGO: WITT_1000003
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/yhu3bozqw-forno-para-pizza-witt-etna-rotante-control
-   PREÇO ATUAL: R$ 9.899,00 (ou R$ 9.404,05 via Pix)
-   PARCELAMENTO: até 12x de R$ 857,44
+   PREÇO ATUAL: R$ 10.999,00 (ou R$ 10.449,05 via Pix)
+   PREÇO ANTERIOR: R$ 9.899,00 (ou R$ 9.404,05 via Pix)
+   VARIAÇÃO: +1.100,00 (+11.1%) ⬆️
+   PARCELAMENTO: até 12x de R$ 952,72
    ESTOQUE: Disponível
 
 37. PRODUTO: Forno para pizza Witt Piccolo Rotante
