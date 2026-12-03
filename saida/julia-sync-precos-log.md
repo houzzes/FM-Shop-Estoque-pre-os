@@ -355,3 +355,15 @@
 - Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
 - Estado final OK: 48 treinamento(s) gerenciado(s).
 
+## 03/12/2026, 09:45:05 — MODE=full — SUCESSO
+
+- Agente 3E22C85CD272807E9D886A87BAFD9D52: name="Julia"
+- Coleta: 48 produtos.
+- Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
+- Treinamentos de texto na Julia: 87 (gerenciados: 48, intocáveis: 39).
+- Plano: criar 0, atualizar 1, excluir 0, sem mudança 47, duplicados a limpar 0.
+-   ~ ATUALIZAR GDEI-CA6040 — Carro de Transporte de Caixas para Massas de Pizza GENUS DEI
+- ATUALIZADO GDEI-CA6040 (3F6CCA4AA8EE70B0A6A486B480B881B5)
+- Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
+- Estado final OK: 48 treinamento(s) gerenciado(s).
+
