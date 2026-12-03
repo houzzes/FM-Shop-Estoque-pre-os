@@ -1,7 +1,7 @@
 PRODUTOS DO E-COMMERCE FM DO BRASIL - PREÇOS ATUALIZADOS
 ==========================================================
 Site: https://loja.fmdobrasil.com.br/
-Data de atualização: 30/11/2026
+Data de atualização: 03/12/2026
 
 ⚠️ IMPORTANTE: Esta listagem contém os PREÇOS ATUALIZADOS coletados diretamente do site.
 Gerada automaticamente pelo monitor de preços da Houzzes.
@@ -216,8 +216,9 @@ CATEGORIA: CAIXA DE FERMENTAÇÃO
    CÓDIGO: GDEI-CA6040
    MARCA: GENUS DEI
    LINK: https://loja.fmdobrasil.com.br/carro-de-transporte-de-bandejas-para-massas-de-pizza-genus-dei-cinza-made-in-italy
-   PREÇO: SOB CONSULTA (falar com o comercial)
-   ESTOQUE: Indisponível
+   PREÇO ATUAL: R$ 890,00 (ou R$ 845,50 via Pix)
+   PARCELAMENTO: até 12x de R$ 77,09
+   ESTOQUE: Disponível
 
 27. PRODUTO: Tampa em PE para Caixa de Fermentação Massa Pizza GENUS DEI
    CÓDIGO: GDEI-COPxxxx
@@ -278,8 +279,6 @@ CATEGORIA: FORNOS
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/jce8o6k6h-forno-para-pizza-witt-piccolo-rotante
    PREÇO ATUAL: R$ 6.450,00 (ou R$ 6.127,50 via Pix)
-   PREÇO ANTERIOR: R$ 5.850,00 (ou R$ 5.557,50 via Pix)
-   VARIAÇÃO: +600,00 (+10.3%) ⬆️
    PARCELAMENTO: até 12x de R$ 558,69
    ESTOQUE: Disponível
 
@@ -288,8 +287,6 @@ CATEGORIA: FORNOS
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/ug6kxn687-forno-para-pizza-witt-etna-fermo
    PREÇO ATUAL: R$ 6.399,00 (ou R$ 6.079,05 via Pix)
-   PREÇO ANTERIOR: R$ 5.760,00 (ou R$ 5.472,00 via Pix)
-   VARIAÇÃO: +639,00 (+11.1%) ⬆️
    PARCELAMENTO: até 12x de R$ 554,27
    ESTOQUE: Disponível
 
@@ -298,8 +295,6 @@ CATEGORIA: FORNOS
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/forno-para-pizza-witt-etna-rotante
    PREÇO ATUAL: R$ 8.212,00 (ou R$ 7.801,40 via Pix)
-   PREÇO ANTERIOR: R$ 7.390,80 (ou R$ 7.021,26 via Pix)
-   VARIAÇÃO: +821,20 (+11.1%) ⬆️
    PARCELAMENTO: até 12x de R$ 711,31
    ESTOQUE: Disponível
 
@@ -308,8 +303,6 @@ CATEGORIA: FORNOS
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/yhu3bozqw-forno-para-pizza-witt-etna-rotante-control
    PREÇO ATUAL: R$ 10.999,00 (ou R$ 10.449,05 via Pix)
-   PREÇO ANTERIOR: R$ 9.899,00 (ou R$ 9.404,05 via Pix)
-   VARIAÇÃO: +1.100,00 (+11.1%) ⬆️
    PARCELAMENTO: até 12x de R$ 952,72
    ESTOQUE: Disponível
 

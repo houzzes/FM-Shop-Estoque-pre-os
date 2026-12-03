@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-11-30T23:30:00.265Z",
+  "coletadoEm": "2026-12-03T12:45:00.004Z",
   "total": 48,
   "produtos": [
     {
@@ -335,10 +335,10 @@
       "categoria": "CAIXA DE FERMENTAÇÃO",
       "sobConsulta": false,
       "aPartirDe": false,
-      "precoCartao": null,
-      "precoPix": null,
-      "parcelamento": null,
-      "estoque": "Indisponível"
+      "precoCartao": 890,
+      "precoPix": 845.5,
+      "parcelamento": "até 12x de R$ 77,09",
+      "estoque": "Disponível"
     },
     {
       "nome": "Tampa em PE para Caixa de Fermentação Massa Pizza GENUS DEI",
