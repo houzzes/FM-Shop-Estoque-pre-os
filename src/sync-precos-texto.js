@@ -30,6 +30,8 @@
  * 4. MODE=dry-run (padrão) não escreve nada.
  * 5. Com FILTRO ativo, exclusões e limpeza de duplicados são DESLIGADAS —
  *    rollout parcial nunca apaga nada fora do escopo.
+ * 6. A única parte do PROMPT que este script toca é a linha FORNOS (ver
+ *    atualizarTabelaFornos). O prompt nunca vai para o log.
  *
  * Env:
  *   GPTMAKER_API_KEY — chave de API (secret no GitHub Actions)
@@ -209,6 +211,85 @@ function preview() {
   return "PREVIEW OK";
 }
 
+/* TABELA DE FORNOS NO PROMPT (07/12/2026, OK do Guilherme)
+ * -------------------------------------------------------
+ * Com resposta curta do cliente ("1", "sim", "pode passar") a busca não traz
+ * o bloco do forno e a Julia inventava o preço (R$ 6.990 para Piccolo e
+ * eGNITE, 3 casos reais de 02 a 04/12). Testado: só a tabela dos fornos
+ * DENTRO do prompt, sempre no contexto, segurou (0 erro em 36 conversas).
+ * O preço passa a morar em dois lugares; esta função mantém a linha FORNOS do
+ * prompt igual à coleta. Ela só troca essa linha: o resto do prompt é
+ * intocável. Falha (linha ausente, forno novo sem rótulo, teto de 3.000,
+ * releitura diferente) = job vermelho e prompt sem mudança.
+ * O prompt NUNCA vai para o log: o repositório é público. */
+const TETO_PROMPT = 3000;
+const CABECALHO_FORNOS = "FORNOS (cartão; Pix; 12x de): ";
+const RE_LINHA_FORNOS = /^FORNOS \(cartão; Pix; 12x de\): .*$/m;
+// Ordem e rótulo de cada forno na tabela. Forno novo na loja = acrescentar aqui.
+const ROTULOS_FORNOS = [
+  ["WITT_8065018", "Piccolo Rotante"],
+  ["WITT_10000251x", "eGNITE Control 13"],
+  ["WITT_10000242x", 'Etna Control 13"'],
+  ["WITT_8065003", "Etna Fermo"],
+  ["WITT_8065001", "Etna Rotante"],
+  ["WITT_1000003", 'Etna Rotante Control 16"'],
+];
+
+function numeroBR(n) {
+  return brl(n).replace("R$ ", "");
+}
+
+/** Monta a linha FORNOS a partir da coleta. */
+function linhaFornos(produtos) {
+  const rotulados = new Set(ROTULOS_FORNOS.map(([c]) => c));
+  const semRotulo = produtos.filter((p) => /^Forno para pizza/i.test(p.nome) && !rotulados.has(p.codigo));
+  if (semRotulo.length) {
+    throw new Error(`Forno sem rótulo na tabela do prompt: ${semRotulo.map((p) => p.codigo).join(", ")}. Acrescentar em ROTULOS_FORNOS.`);
+  }
+  const porCodigo = new Map(produtos.map((p) => [p.codigo, p]));
+  const itens = ROTULOS_FORNOS.map(([codigo, rotulo]) => {
+    const p = porCodigo.get(codigo);
+    if (!p || p.sobConsulta || !p.precoCartao || p.aPartirDe) return `${rotulo} indisponível`;
+    const partes = [numeroBR(p.precoCartao).replace(/,00$/, "")];
+    if (p.precoPix) partes.push(numeroBR(p.precoPix));
+    const m = (p.parcelamento || "").match(/^até 12x de R\$ ([\d.,]+)$/);
+    if (m) partes.push(m[1]);
+    return `${rotulo} ${partes.join("; ")}`;
+  });
+  return CABECALHO_FORNOS + itens.join(" | ");
+}
+
+/** Mantém a linha FORNOS do prompt igual à coleta. */
+async function atualizarTabelaFornos(produtos) {
+  const linha = linhaFornos(produtos);
+  const agente = await api("GET", `/agent/${AGENT_ID}`);
+  if ((agente.name || "").trim().toLowerCase() !== NOME_ESPERADO) {
+    throw new Error("TRAVA DE IDENTIDADE na tabela de fornos. Nada foi alterado.");
+  }
+  const prompt = agente.behavior || "";
+  const achadas = prompt.match(new RegExp(RE_LINHA_FORNOS.source, "gm")) || [];
+  if (achadas.length !== 1) throw new Error(`Linha FORNOS do prompt: esperava 1, achei ${achadas.length}. Nada foi alterado.`);
+  if (achadas[0] === linha) {
+    log("Tabela de fornos do prompt: sem mudança.");
+    return;
+  }
+  const novo = prompt.replace(RE_LINHA_FORNOS, () => linha);
+  if (novo.length > TETO_PROMPT) throw new Error(`Prompt com a tabela nova teria ${novo.length} chars (teto ${TETO_PROMPT}). Nada foi alterado.`);
+  log(`Tabela de fornos do prompt: MUDA para "${linha}" (prompt ${prompt.length} → ${novo.length} chars).`);
+  if (MODE !== "full") {
+    log("DRY-RUN: tabela de fornos não gravada.");
+    return;
+  }
+  // PUT do agente exige o corpo inteiro; só o behavior muda.
+  const corpo = {};
+  for (const k of ["id", "avatar", "name", "status", "communicationType", "type", "jobName", "jobDescription", "jobSite"]) corpo[k] = agente[k];
+  corpo.behavior = novo;
+  await api("PUT", `/agent/${AGENT_ID}`, corpo);
+  const depois = await api("GET", `/agent/${AGENT_ID}`);
+  if (depois.behavior !== novo) throw new Error("Releitura do prompt diferente do gravado. VERIFICAR NO PAINEL.");
+  log("Tabela de fornos do prompt: GRAVADA e conferida.");
+}
+
 async function main() {
   if (MODE === "preview") return preview();
   if (!GPTMAKER_API_KEY) throw new Error("GPTMAKER_API_KEY ausente.");
@@ -278,6 +359,7 @@ async function main() {
     log("DRY-RUN: nada foi alterado.");
     console.log("\n--- AMOSTRA DOS TEXTOS GERADOS ---\n");
     for (const p of alvo.slice(0, 3)) console.log(textoDoProduto(p, dataBR) + "\n---");
+    await atualizarTabelaFornos(produtos);
     return "DRY-RUN OK";
   }
 
@@ -310,6 +392,10 @@ async function main() {
     throw new Error(`Esperava ${produtos.length} gerenciados, há ${depoisMapa.size}. VERIFICAR NO PAINEL.`);
   }
   log(`Estado final OK: ${depoisMapa.size} treinamento(s) gerenciado(s).`);
+
+  // 7. Tabela de fornos do prompt (depois dos treinamentos: se falhar, os
+  //    treinamentos já estão certos e o job fica vermelho).
+  await atualizarTabelaFornos(produtos);
   return "SUCESSO";
 }
 
