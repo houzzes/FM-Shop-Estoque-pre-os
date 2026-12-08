@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-12-03T12:45:00.004Z",
+  "coletadoEm": "2026-12-08T21:59:43.941Z",
   "total": 48,
   "produtos": [
     {
@@ -413,9 +413,9 @@
       "categoria": "FORNOS",
       "sobConsulta": false,
       "aPartirDe": false,
-      "precoCartao": 6390,
-      "precoPix": 6070.5,
-      "parcelamento": "até 12x de R$ 553,49",
+      "precoCartao": 7100,
+      "precoPix": 6745,
+      "parcelamento": "até 12x de R$ 614,99",
       "estoque": "Disponível"
     },
     {
@@ -478,9 +478,9 @@
       "categoria": "FORNOS",
       "sobConsulta": false,
       "aPartirDe": false,
-      "precoCartao": 5270,
-      "precoPix": 5006.5,
-      "parcelamento": "até 12x de R$ 456,48",
+      "precoCartao": 5858,
+      "precoPix": 5565.1,
+      "parcelamento": "até 12x de R$ 507,41",
       "estoque": "Disponível"
     },
     {

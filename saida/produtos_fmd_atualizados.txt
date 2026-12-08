@@ -1,7 +1,7 @@
 PRODUTOS DO E-COMMERCE FM DO BRASIL - PREÇOS ATUALIZADOS
 ==========================================================
 Site: https://loja.fmdobrasil.com.br/
-Data de atualização: 03/12/2026
+Data de atualização: 08/12/2026
 
 ⚠️ IMPORTANTE: Esta listagem contém os PREÇOS ATUALIZADOS coletados diretamente do site.
 Gerada automaticamente pelo monitor de preços da Houzzes.
@@ -270,8 +270,10 @@ CATEGORIA: FORNOS
    CÓDIGO: WITT_10000251x
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/zs9hywgy0-forno-para-pizza-witt-etna-control-13-rotante
-   PREÇO ATUAL: R$ 6.390,00 (ou R$ 6.070,50 via Pix)
-   PARCELAMENTO: até 12x de R$ 553,49
+   PREÇO ATUAL: R$ 7.100,00 (ou R$ 6.745,00 via Pix)
+   PREÇO ANTERIOR: R$ 6.390,00 (ou R$ 6.070,50 via Pix)
+   VARIAÇÃO: +710,00 (+11.1%) ⬆️
+   PARCELAMENTO: até 12x de R$ 614,99
    ESTOQUE: Disponível
 
 33. PRODUTO: Forno para pizza Witt Etna Control 13&quot; Rotante
@@ -310,8 +312,10 @@ CATEGORIA: FORNOS
    CÓDIGO: WITT_8065018
    MARCA: WITT
    LINK: https://loja.fmdobrasil.com.br/forno-para-pizza-witt-piccolo-rotante
-   PREÇO ATUAL: R$ 5.270,00 (ou R$ 5.006,50 via Pix)
-   PARCELAMENTO: até 12x de R$ 456,48
+   PREÇO ATUAL: R$ 5.858,00 (ou R$ 5.565,10 via Pix)
+   PREÇO ANTERIOR: R$ 5.270,00 (ou R$ 5.006,50 via Pix)
+   VARIAÇÃO: +588,00 (+11.2%) ⬆️
+   PARCELAMENTO: até 12x de R$ 507,41
    ESTOQUE: Disponível
 
 CATEGORIA: PÁS DE PIZZA
