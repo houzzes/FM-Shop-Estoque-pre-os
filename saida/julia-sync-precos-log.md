@@ -367,3 +367,19 @@
 - Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
 - Estado final OK: 48 treinamento(s) gerenciado(s).
 
+## 08/12/2026, 18:59:50 — MODE=full — SUCESSO
+
+- Agente 3E22C85CD272807E9D886A87BAFD9D52: name="Julia"
+- Coleta: 48 produtos.
+- Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
+- Treinamentos de texto na Julia: 87 (gerenciados: 48, intocáveis: 39).
+- Plano: criar 0, atualizar 2, excluir 0, sem mudança 46, duplicados a limpar 0.
+-   ~ ATUALIZAR WITT_10000251x — Forno para pizza Witt eGNITE Control 13 - 220V
+-   ~ ATUALIZAR WITT_8065018 — Forno para pizza Witt Piccolo Rotante
+- ATUALIZADO WITT_10000251x (3FCD862C207E10B26CEA7E06F10FE238)
+- ATUALIZADO WITT_8065018 (3F6CC91BCC9530B5A5C3D614F373F6EB)
+- Campos do 1º treinamento retornado: id, text, image, audio, video, website, trainingSubPages, trainingInterval, documentUrl, documentName, documentMimetype, type, callbackUrl
+- Estado final OK: 48 treinamento(s) gerenciado(s).
+- Tabela de fornos do prompt: MUDA para "FORNOS (cartão; Pix; 12x de): Piccolo Rotante 5.858; 5.565,10; 507,41 | eGNITE Control 13 7.100; 6.745,00; 614,99 | Etna Control 13" 6.450; 6.127,50; 558,69 | Etna Fermo 6.399; 6.079,05; 554,27 | Etna Rotante 8.212; 7.801,40; 711,31 | Etna Rotante Control 16" 10.999; 10.449,05; 952,72" (prompt 2989 → 2989 chars).
+- Tabela de fornos do prompt: GRAVADA e conferida.
+
